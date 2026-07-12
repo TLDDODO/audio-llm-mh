@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.DS_Store
+
+# generated manifests, training outputs, raw data — never committed
+data/*.jsonl
+outputs/*
+!outputs/.gitkeep
+MELD.Raw*
+audio/

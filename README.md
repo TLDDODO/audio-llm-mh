@@ -19,13 +19,6 @@ for the full proposal, hypothesis, and the controlled coupled-vs-decoupled compa
   the same ablation trio is re-run on the result to measure whether collapse moved.
 - See "Known simplifications" for what this does and doesn't validate.
 
-## Why this can't run in this sandbox
-
-Verified when this skeleton was written: no `nvidia-smi`, no `torch` installed, and
-`huggingface.co` returns 403 (network policy blocks it). This sandbox is isolated from the
-author's local machine, but it is also isolated from the H100 -- it's a place to author code,
-not to run it.
-
 ## Layout
 
 ```
